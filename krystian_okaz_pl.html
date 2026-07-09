@@ -1,16 +1,69 @@
 <!doctype html>
-<html lang="en">
+<html lang="pl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Krystian Okaz — CV</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta
+      name="description"
+      content="CV Krystiana Okaza — Web Developer i Infrastructure Engineer z 14+ latami doświadczenia w budowie i skalowaniu platform WordPress i full-stack, optymalizacji wydajności oraz infrastrukturze webowej."
+    />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://krystianokaz.com/krystian_okaz_pl" />
+    <link rel="alternate" hreflang="en" href="https://krystianokaz.com/krystian_okaz_en" />
+    <link rel="alternate" hreflang="pl" href="https://krystianokaz.com/krystian_okaz_pl" />
+    <link rel="alternate" hreflang="x-default" href="https://krystianokaz.com/krystian_okaz_en" />
     <link
-      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&family=Fira+Code:wght@300;400;500&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="fonts/jbmono-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
     <style>
+      /* ── SELF-HOSTED FONTS (JetBrains Mono, variable 300–700) ─────── */
+      @font-face {
+        font-family: "JetBrains Mono";
+        font-style: normal;
+        font-weight: 300 700;
+        font-display: swap;
+        src: url(fonts/jbmono-latin.woff2) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC,
+          U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+          U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "JetBrains Mono";
+        font-style: normal;
+        font-weight: 300 700;
+        font-display: swap;
+        src: url(fonts/jbmono-latin-ext.woff2) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+          U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+          U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113,
+          U+2C60-2C7F, U+A720-A7FF;
+      }
+      @font-face {
+        font-family: "JetBrains Mono";
+        font-style: italic;
+        font-weight: 300 700;
+        font-display: swap;
+        src: url(fonts/jbmono-italic-latin.woff2) format("woff2");
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC,
+          U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+          U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: "JetBrains Mono";
+        font-style: italic;
+        font-weight: 300 700;
+        font-display: swap;
+        src: url(fonts/jbmono-italic-latin-ext.woff2) format("woff2");
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7,
+          U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+          U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113,
+          U+2C60-2C7F, U+A720-A7FF;
+      }
       html,
       body,
       * {
@@ -23,24 +76,26 @@
         --bg: #fafafa;
         --surface: #f3f3f3;
         --border: #dddddd;
-        --text: #222222;
-        --muted: #6f6f6f;
+        --text: #1a1a1a;
+        --muted: #565656;
         --accent: #111111;
-        --dim: #8a8a8a;
-        --green: #1f8f4e;
-        --prompt: #b5b5b5;
+        --dim: #3f3f3f;
+        --green: #187a41;
+        --prompt: #6a6a6a;
+        --link: #5a3fb8;
         color-scheme: light;
       }
       html:has(#themeToggle:checked) {
         --bg: #0a0a0a;
         --surface: #111111;
         --border: #2a2a2a;
-        --text: #e8e8e8;
-        --muted: #666666;
+        --text: #ededed;
+        --muted: #8f8f8f;
         --accent: #ffffff;
-        --dim: #999999;
+        --dim: #b4b4b4;
         --green: #7fff7f;
-        --prompt: #555555;
+        --prompt: #8a8a8a;
+        --link: #c0a8ff;
         color-scheme: dark;
       }
 
@@ -59,7 +114,8 @@
       body {
         background: var(--bg);
         color: var(--text);
-        font-family: "JetBrains Mono", "Fira Code", monospace;
+        font-family: "JetBrains Mono", ui-monospace, "Cascadia Code",
+          "Source Code Pro", Menlo, Consolas, monospace;
         font-size: 13.5px;
         line-height: 1.75;
         min-height: 100vh;
@@ -302,7 +358,7 @@
 	  font-size: 11px;
           color: var(--muted);
           letter-spacing: 0.04em;
-	  	  color: #c0a8ff;
+	  	  color: var(--link);
         text-decoration: none;
         transition:
           color 0.15s,
@@ -406,7 +462,7 @@
 
       .job-body li.client::before {
         content: "  ·";
-        color: var(--border);
+        color: var(--prompt);
       }
 
       /* ── SUB-PROJECT ──────────────────────────────────────────────── */
@@ -788,7 +844,11 @@
       
 
       <label class="switch header-switch">
-        <input type="checkbox" id="themeToggle" />
+        <input
+          type="checkbox"
+          id="themeToggle"
+          aria-label="Przełącz motyw jasny i ciemny"
+        />
         <span class="slider round"></span>
       </label>
 
